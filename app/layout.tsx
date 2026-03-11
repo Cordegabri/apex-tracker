@@ -9,6 +9,9 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'APEX Tracker - Entrenamiento y Nutricion',
   description: 'Sistema de seguimiento hiper-personalizado para atletas avanzados',
+  manifest: '/manifest.json',
+  themeColor: '#000000',
+  viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
   generator: 'v0.app',
   icons: {
     icon: [
